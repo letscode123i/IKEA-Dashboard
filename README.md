@@ -51,3 +51,4 @@ Who can use it
 Marketing teams can pick the right message for each segment: reward Champions, retain Loyal, win back Risk, nurture New.
 Sales and business managers can see how dependent revenue is on one segment and plan around the Q4 peak.
 Analysts can reuse the RFM logic on their own customer data.
+![IKEA Dashboard](IKEA Overview_customer.png)
